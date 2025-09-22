@@ -1,47 +1,167 @@
 body{
   font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
 }
 
 #main{
   background-color: #dbdbdb;
-  border-radius: 5px;
+  border-radius: 15px;
+  padding: 30px;
   padding-bottom: 15px;
+  max-width: 1000px;
+  margin: 0 auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
 }
 
 h1, h4{
   text-align: center;
 }
 
+h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+  color: #2c3e50;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
 h4{
   font-weight: normal;
+  color: #7f8c8d;
+  margin: 5px 0;
 }
 
 #img-div{
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin: 15px;
-  padding: 7px;
+  margin: 30px 15px;
+  padding: 20px;
   background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
 }
 
-div > img{
-  width: 10%;
+/* Contenedor para las imágenes lado a lado */
+#img-div > img {
+  width: 200px;
   max-width: 100%;
-  height: auto;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 5px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 3px solid #ecf0f1;
+}
+
+#img-div > img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* Si quieres las imágenes una al lado de la otra */
+#img-div {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
 }
 
 #img-caption{
   text-align: center;
-  margin-top: 4px;
+  margin-top: 15px;
   margin-bottom: 4px;
   padding: 0;
+  font-style: italic;
+  color: #34495e;
+  width: 100%;
 }
 
 #tribute-info{
+  text-align: left;
+  margin-top: 30px;
+}
+
+#tribute-info h3 {
   text-align: center;
+  color: #2c3e50;
+  font-size: 1.5em;
+  margin-bottom: 30px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+li {
+  background: white;
+  margin: 8px 0;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border-left: 4px solid #3498db;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+li:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border-left-color: #e74c3c;
 }
 
 #year{
   font-weight: bold;
+  background: linear-gradient(45deg, #3498db, #2980b9);
+  color: white;
+  margin: 20px 0 10px 0;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1.2em;
+  border: none;
+  box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+}
+
+#year:hover {
+  background: linear-gradient(45deg, #2980b9, #3498db);
+  transform: translateY(-2px);
+}
+
+#tribute-link {
+  color: #3498db;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+#tribute-link:hover {
+  color: #e74c3c;
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #main {
+    margin: 10px;
+    padding: 20px;
+  }
+  
+  h1 {
+    font-size: 2em;
+  }
+  
+  #img-div > img {
+    width: 150px;
+    height: 200px;
+  }
+  
+  #img-div {
+    flex-direction: column;
+    align-items: center;
+  }
 }
